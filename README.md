@@ -32,7 +32,7 @@ high-dimensional inference, and scientific computing.
 
 | University | Degree | Period |
 |---|---|---|
-| Marquette University | PhD, Computational Mathematical and Statistical Sciences | 2026–Present |
+| Marquette University | PhD, Computational Mathematical and Statistical Sciences | Aug 2026–Present |
 | University of Iowa | MS, Statistics | 2024–2026 |
 | University of Rhode Island | MS, Statistics | 2022–2024 |
 | K. N. Toosi University of Technology | MS, Industrial Engineering | 2015–2017 |
