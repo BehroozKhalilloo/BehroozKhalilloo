@@ -9,7 +9,7 @@ Marquette University, Milwaukee, Wisconsin
 
 ## About
 
-I am a doctoral student in Computational Mathematical and
+I am a random person on this realized planet called Earth, and also a doctoral student in Computational Mathematics and
 Statistical Sciences at Marquette University.
 
 My background includes two master's degrees in Statistics
