@@ -79,7 +79,6 @@ missing-data methods, and statistical model validation.
 
 ## Computational Research
 
-[Quant Alpha Research](https://github.com/BehroozKhalilloo/quant-alpha-research)
 
 Experimental research framework for statistical signals,
 portfolio construction, financial time series, and backtesting.
